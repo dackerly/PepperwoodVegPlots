@@ -19,14 +19,15 @@
 18,Pseudotsuga menziesii,Douglas-Fir,PSEMEN,PSEMEN,T,E,N,C,CON,NS.Con,Yes
 19,Quercus agrifolia,Coast Live Oak,QUEAGR,QUEAGR,T,E,Y,A,EHRO,EHRO,Yes
 20,Quercus berberidifolia,Scrub Oak,QUEBER,QUEBER,S,E,Y,A,WHTO,R.Shrub,No
-21,Quercus douglassii,Blue Oak,QUEDOU,QUEDOU,T,D,Y,A,WHTO,WHTO,Yes
-22,Quercus garryana,Oregon White Oak,QUEGAR,QUEGAR,T,D,Y,A,WHTO,WHTO,Yes
-23,Quercus kelloggii,California Black Oak,QUEKEL,QUEKEL,T,D,Y,A,EHRO,EHRO,Yes
-24,Quercus lobata,Valley Oak,QUELOB,QUELOB,T,D,Y,A,WHTO,WHTO,No
-25,Quercus wislizeni,Interior Live Oak,QUEWIS,QUEWIS,T,E,Y,A,EHRO,EHRO,No
-26,Rhamnus crocea,Spriny Reberry,RHACRO,RHACRO,S,E,Y,A,Other,R.Shrub,No
-27,Salix sp.,Willow,SAL_SP,SAL.SP,T,D,Y,A,Other,R.Shrub,No
-28,Sambucus nigra,Black Elderberry,SAMNIG,SAMNIG,S,D,Y,A,Other,R.Shrub,No
-29,Sequoia sempervirens,Redood,SEQSEM,SEQSEM,T,E,Y,C,CON,R.Con,No
-30,Torreya californica,California Torreya,TORCAL,TORCAL,S,E,Y,C,CON,R.Shrub,No
-31,Umbellularia californica,California Bay,UMBCAL,UMBCAL,T,E,Y,A,EHRO,EHRO,Yes
+21,Quercus Decsp.,Deciduous White Oak,QUEDEC,QUEDEC,T,D,Y,A,WHTO,WHTO,Yes
+22,Quercus douglassii,Blue Oak,QUEDOU,QUEDOU,T,D,Y,A,WHTO,WHTO,Yes
+23,Quercus garryana,Oregon White Oak,QUEGAR,QUEGAR,T,D,Y,A,WHTO,WHTO,Yes
+24,Quercus kelloggii,California Black Oak,QUEKEL,QUEKEL,T,D,Y,A,EHRO,EHRO,Yes
+25,Quercus lobata,Valley Oak,QUELOB,QUELOB,T,D,Y,A,WHTO,WHTO,No
+26,Quercus wislizeni,Interior Live Oak,QUEWIS,QUEWIS,T,E,Y,A,EHRO,EHRO,No
+27,Rhamnus crocea,Spriny Reberry,RHACRO,RHACRO,S,E,Y,A,Other,R.Shrub,No
+28,Salix sp.,Willow,SAL_SP,SAL.SP,T,D,Y,A,Other,R.Shrub,No
+29,Sambucus nigra,Black Elderberry,SAMNIG,SAMNIG,S,D,Y,A,Other,R.Shrub,No
+30,Sequoia sempervirens,Redood,SEQSEM,SEQSEM,T,E,Y,C,CON,R.Con,No
+31,Torreya californica,California Torreya,TORCAL,TORCAL,S,E,Y,C,CON,R.Shrub,No
+32,Umbellularia californica,California Bay,UMBCAL,UMBCAL,T,E,Y,A,EHRO,EHRO,Yes
