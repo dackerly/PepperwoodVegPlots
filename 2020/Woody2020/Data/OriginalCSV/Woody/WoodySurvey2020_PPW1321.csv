@@ -2,33 +2,33 @@
 Notes,"DOZED, A1 TOTALLY (DK = DOZERKILL)",,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,Height,BD,,,Height ,Count >50,,,
 Quad,Type,Tree Tag No., X (cm),Y (cm),Species,Survival,Basal,Epicormic,Apical,% Living Canopy ,SA or Stump Height (cm),SA or Stump BD (cm),SA  Stem#,DBH (cm),Basal resrpout (height),Basal Resprout count ,Tag pulled,SOD on Bay ,Notes
-A1,SA,2350,,,UMBCAL,0,0,,,,,,,,,,LOST,,DK
-A1,SA,2353,,,CERBET,0,0,,,,,,,,,,LOST,,DK
-A1,SA,5850,,,FRACAL,0,0,,,,,,,,,,LOST,,DK
-A1,SA,5957,,,UMBCAL,0,0,,,,,,,,,,LOST,,DK
+A1,SA,2350,,,UMBCAL,0,0,,,,,,,,,,,,LOST/ Dozer Killed
+A1,SA,2353,,,CERBET,0,0,,,,,,,,,,,,LOST/ Dozer Killed
+A1,SA,5850,,,FRACAL,0,0,,,,,,,,,,,,LOST/ Dozer Killed
+A1,SA,5957,,,UMBCAL,0,0,,,,,,,,,,,,LOST/ Dozer Killed
 B1,TR,2403,,,QUEGAR,1,0,0,1,99,,,,,,,,,
 B1,SA,5857,,,UMBCAL,0,1,,,,42,0.57,0,,,,,,
 B1,SA,5855,,,UMBCAL,0,1,,,,82.5,0.88,1,,,,,,
 B1,SA,5856,,,FRACAL,0,1,,,,33.7,0.36,1,,,,,,TAG REPLACED
-B1,SA,6437,,,FRACAL,0,0,,,,,,,,,,LOST,,DK
+B1,SA,6437,,,FRACAL,0,0,,,,,,,,,,,,LOST/ Dozer Killed
 C1,TR,2405,,,QUEGAR,1,1,0,1,99,,,,,57.8,1,,,
 C1,SA,6438,,,FRACAL,0,0,,,,,,,,,,,,BF
 C1,TR,2407,380,412,QUEGAR,1,0,0,1,99,,,,,,,,,CORRECTED X
 C1,SA,5978,420,492,UMBCAL,0,1,,,,68.9,0.78,2,,,,,,
 C1,SA,6439,420,460,FRACAL,0,0,,,,,,,,,,,,BF
 C1,SA,2408,420,430,FRACAL,1,0,,,,46.3,0.42,3,,,,,,"NF IN 2019, WRONG X"
-B1,SA,2404,180,170,FRACAL,0,0,,,,,,,,,,1,,"POSSIBLY JW IN B1, 2404 NOT ASSIGNED TO IT"
-B1,SA,2406,,,UMBCAL,0,0,,,,,,,,,,LOST,,NOT FOUND
+B1,SA,2404,180,170,FRACAL,0,0,,,,,,,,,,1,,"POSSIBLY JUV IN B1, 2404 NOT ASSIGNED TO IT"
+B1,SA,2406,,,UMBCAL,0,0,,,,,,,,,,,,NOT FOUND
 C2,TR,2418,,,QUEGAR,0,0,0,0,0,,,,,,,,,SNAG
 C2,SA,2416,,,UMBCAL,0,1,,,,84.2,1.42,7,,,,,1,SOD
 C2,SA,2415,,,UMBCAL,0,0,,,,,,,,,,1,,DK
 C2,SA,6985,320,175,UMBCAL,0,1,,,,18.5,0.26,3,,,,,,XY MATCHES 5976 BUT NEW TAG
-B2,SA,5858,,,FRACAL,0,0,,,,,,,,,,LOST,,
+B2,SA,5858,,,FRACAL,0,0,,,,,,,,,,,,LOST/ Dozer Killed
 A2,TR,2356,,,QUEGAR,1,1,0,1,99,,,,,55,1,,,
 A2,TR,2357,,,QUEGAR,0,0,0,0,0,,,,,,,,,
 A2,SA,2358,,,UMBCAL,0,1,,,,43.8,0.38,1,,,,,,NO SOD
-A2,SA,2354,,,UMBCAL,0,0,,,,,,,,,,LOST,,DK
-A2,SA,5851,,,UMBCAL,0,0,,,,,,,,,,LOST,,DK
+A2,SA,2354,,,UMBCAL,0,0,,,,,,,,,,,,LOST/ Dozer Killed
+A2,SA,5851,,,UMBCAL,0,0,,,,,,,,,,,,LOST/ Dozer Killed
 A2,SA,6986,335,480,ARBMEN,1,0,,,,51.5,0.76,1,,,,,,NEW SA
 D1,TR,2475,,,QUEKEL,1,0,1,1,99,,,,,,,,,
 D1,SA,2482,,,AMOCAL,0,1,,,,91.7,0.89,11,,,,,,
@@ -47,7 +47,7 @@ D2,SA,5947,,,UMBCAL,0,1,,,,60.4,0.72,1,,,,,,NO SOD
 D2,SA,5948,,,UMBCAL,0,1,,,,31.8,0.31,2,,,,,,NO SOD
 D2,SA,2460,,,AMOCAL,0,1,,,,101,0.93,8,,,,,,
 D2,SA,2478,,,AMOCAL,0,1,,,,110.5,0.78,17,,,,,,
-D2,SA,5949,,,AMOCAL,0,1,,,,34.8,0.32,4,,,,,,XY SWITCHED
+D2,SA,5949,,,AMOCAL,0,1,,,,34.8,0.32,4,,,,,,XY SWITCHED ( fixed in 2018 data based on this note)- mkqc2026
 D2,TR,2450,,,UMBCAL,0,0,0,0,0,,,,,,,1,,"TR PULLED, OK"
 D2,SA,2470,,,AMOCAL,0,1,,,,62,0.47,34,,,,,,
 D2,SA,2443,,,UMBCAL,0,1,,,,54.4,0.87,1,,,,,,NO SOD
@@ -95,7 +95,7 @@ D3,TR,2439,,,QUEGAR,0,0,0,0,0,,,,,,,1,,"DK, TAG PULLED"
 D2,TR,2462,,,QUEKEL,0,0,0,0,0,,,,,,,,,DEAD ON GROUND
 D2,SA,2468,,,AMOCAL,0,1,,,,52.5,0.33,9,,,,,,
 D2,SA,2467,,,AMOCAL,0,1,,,,21.6,0.21,4,,,,,,RIGHT NEXT TO 2463
-D2,SA,2472,,,AMOCAL,0,0,,,,,,,,,,,,"LISTED TWICE IN 19, NOT OFUND IN 21"
+D2,SA,2472,,,AMOCAL,0,0,,,,,,,,,,,,"LISTED TWICE IN 19, NOT FOUND IN 21"
 D2,SA,2473,,,AMOCAL,0,1,,,,105,0.68,15,,,,,,
 D3,SA,2441,,,UMBCAL,0,1,,,,42.7,0.63,3,,,,,,
 D3,SA,5958,,,UMBCAL,0,1,,,,27,0.35,1,,,,,,

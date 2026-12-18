@@ -8,7 +8,7 @@ UTM-N:,,UTM-N:,,UTM-N:,,,UTM-N:,
 Pictures? (check if complete),,,Slope,,,Aspect ,,
 Quads Completed: ,,,,,,,,
 ,Start Tag: ,,End Tag:,,,,,
-Soil Depth (cm),,,,,,,,
+Canopy Cover,CLOSED,,,,,,,
 B2SW-,"W29,S39,E25,N10",B4SW-,"W36,S7,E15,N8",D2SW-,"W29,S25,E17,N26",,D4SW-,"W13,N5,E7,S13"
 C3SW(center)- ,"W5,S6,E31,N14",,,,,,,
 Enviromental Notes: ,,canopy cover counts are closed- subtract above values from 96,,,,,,
